@@ -112,6 +112,9 @@ CRM's core environment is easily configured using a few different CLI commands b
 will cover setting up things such as sessions, caching, database credentials, and email sending.
 
 ``` bash
+php artisan crm:environment:app
+php artisan crm:environment:mail
+php artisan crm:environment:database
 php artisan crm:install
 ```
 
