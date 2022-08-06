@@ -44,7 +44,7 @@ apt update
 # Add universe repository if you are on Ubuntu 18.04
 apt-add-repository universe
 # Install Dependencies
-apt -y install php8.1 php8.1-{common,cli,gd,mysql,sqlite,mbstring,bcmath,xml,fpm,curl,zip} mariadb-server nginx tar unzip git redis-server
+apt -y install php8.1 php8.1-{common,cli,gd,mysql,sqlite3,mbstring,bcmath,xml,fpm,curl,zip} mariadb-server nginx tar unzip git redis-server
 ```
 
 ### Installing Composer
@@ -86,7 +86,7 @@ mysql -u root -p
 # Remember to change 'yourPassword' below to be a unique password
 CREATE USER 'crmuser'@'127.0.0.1' IDENTIFIED BY 'yourPassword';
 CREATE DATABASE crm;
-GRANT ALL PRIVILEGES ON panel.* TO 'crmuser'@'127.0.0.1' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON crm.* TO 'crmuser'@'127.0.0.1' WITH GRANT OPTION;
 exit
 ```
 
