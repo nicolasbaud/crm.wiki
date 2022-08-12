@@ -197,6 +197,11 @@ Note: When using Apache, make sure you have the `libapache2-mod-php` package ins
 </VirtualHost>
 ```
 
+### Enabling Configuration
+
+Once you've created the file above, simply run the commands below. If you are on CentOS _you do not need to run the commands
+below!_ You only need to run `systemctl restart httpd`.
+
 ```bash
 # You do not need to run any of these commands on CentOS
 sudo ln -s /etc/apache2/sites-available/crm.conf /etc/apache2/sites-enabled/crm.conf
