@@ -7,8 +7,8 @@ You are expected to understand how to read documentation to use this Panel. We h
 
 | Operating System | Version |     Supported      | Notes                                                       |
 |------------------|---------|:------------------:|-------------------------------------------------------------|
-| **Ubuntu**       | 20.04   | :white_check_mark: |                                                             |
-|                  | 22.04   | :white_check_mark: | MariaDB can be installed without the repo setup script.     |
+| **Ubuntu**       | 20.04   | :white_check_mark: | PHP Require extra repo.                                     |
+|                  | 22.04   | :white_check_mark: | PHP Require extra repo.                                     |
 | **Debian**       | 10      | :white_check_mark: |                                                             |
 |                  | 11      | :white_check_mark: | Documentation written assuming Debian 11 as the base OS.    |
 
